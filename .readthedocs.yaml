@@ -11,3 +11,5 @@ python:
     # install notebook itself
     - method: pip
       path: '.[docs]'
+
+      zlfrlzefr
